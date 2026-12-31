@@ -26,7 +26,7 @@ MODEL_FILES = {
         BASE_DIR / "naive_bayes_spam_model.pkl",  # uploaded filename fallback
     ],
     "SMS Spam Detection Model": [
-        BASE_DIR / "sms spam detection.pkl",
+        BASE_DIR / "sms_spam_detection.pkl",
         BASE_DIR / "sms_spam_model.pkl",  # uploaded filename fallback
     ],
 }
